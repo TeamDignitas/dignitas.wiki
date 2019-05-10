@@ -36,3 +36,59 @@ Most likely you will only need to change
 mysql -u root -e 'create database tbd2 charset utf8mb4';
 php scripts/migration.php 
 ```
+
+## Modify /etc/httpd/conf/httpd.conf (as root)
+
+Activate `mod_rewrite`: ensure the following line is not commented out:
+
+```
+LoadModule rewrite_module modules/mod_rewrite.so
+```
+
+Configure [php-apache](https://wiki.archlinux.org/index.php/Apache_HTTP_Server#Using_libphp) following the instructions.
+
+Allow `.htaccess` files:
+
+```
+<Directory "/srv/http">
+    ...
+    AllowOverride All
+    ....
+</Directory>
+```
+
+## Restart the services
+
+```bash
+sudo systemctl restart mariadb
+sudo apachectl restart
+```
+
+## Try it!
+
+Now http://localhost/tbd/www/ should work.
+
+OS X
+Urmați aceste instrucțiuni de instalare pentru OS X cu MAMP
+
+## Keeping up to date
+
+Update the code:
+
+```bash
+git pull
+```
+
+Git will let you know if any further action is needed:
+
+* database schema changes: run `php tools/migration.php`;
+* config file changes: compare your `Config.php` file with `Config.php.sample`;
+* htaccess changes: compare your `www/.htaccess` file with `www/.htaccess.sample`.
+
+## Coding style
+
+We follow the [Google Java style guide](https://google.github.io/styleguide/javaguide.html). Most of the time you can just follow the style of existing code.
+
+## Localization
+
+See [Localization](https://github.com/CatalinFrancu/tbd/wiki/Localization).
