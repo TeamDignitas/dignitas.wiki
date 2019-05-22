@@ -1,4 +1,4 @@
-This table stores `name = value` pairs that are required for database consistency (for example `Schema.version`, which contains the number of the last patch applied).
+A `variable` is a `name = value` pair required for database consistency (for example `Schema.version`, which contains the number of the last patch applied).
 
 Column | Description
 ------ | -----------
