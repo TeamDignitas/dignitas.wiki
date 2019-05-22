@@ -1,4 +1,4 @@
-A `password_token` is a random sent to a user in an email to help the user reset their password.
+A `password_token` is a random string sent to a user in an email to help the user reset their password.
 
 Column | Description
 ------ | -----------
