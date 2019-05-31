@@ -68,9 +68,6 @@ sudo apachectl restart
 
 Now http://localhost/tbd/www/ should work.
 
-OS X
-Urmați aceste instrucțiuni de instalare pentru OS X cu MAMP
-
 ## Keeping up to date
 
 Update the code:
