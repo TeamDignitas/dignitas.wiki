@@ -33,7 +33,7 @@ Most likely you will only need to change
 ## Create an empty database
 
 ```bash
-mysql -u root -e 'create database tbd2 charset utf8mb4';
+mysql -u root -e 'create database tbd charset utf8mb4';
 php scripts/migration.php 
 ```
 
