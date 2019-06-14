@@ -30,6 +30,15 @@ Most likely you will only need to change
 * `URL_HOST` and `URL_PREFIX` if your website URL is different;
 * `DB_*` if your MariaDB has different connection parameters.
 
+## Set up the log file
+
+Replace `/var/log/tbd.log` with the value you chose for `LOG_FILE` in `Config.php`.
+
+```bash
+sudo touch /var/log/tbd.log
+sudo chmod 666 /var/log/tbd.log
+```
+
 ## Create an empty database
 
 ```bash
