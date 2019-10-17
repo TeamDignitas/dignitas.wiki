@@ -1,6 +1,6 @@
 ## Basics
 
-The _tbd_ database is in Romanian. The interface, however, has full localization support. To achieve this, strings in PHP and in Smarty templates are written in English and surrounded by calls to `gettext()`, such as
+The _dignitas_ database is in Romanian. The interface, however, has full localization support. To achieve this, strings in PHP and in Smarty templates are written in English and surrounded by calls to `gettext()`, such as
 
 ```php
 {t}remember me for one year{/t}
@@ -69,7 +69,7 @@ poedit locale/<your_language>/LC_MESSAGES/messages.po
 * Under _Edit > Preferences > Extractors_, hit _+_ to add a new parser. Set these values:
   * language = Smarty
   * extensions = *.tpl
-  * parser command = php /path/to/tbd/lib/smarty-plugins/tsmarty2c.php -o %o %F
+  * parser command = php /path/to/dignitas/lib/smarty-plugins/tsmarty2c.php -o %o %F
   * an item in input files list = %f
 
 To do the actual translation:
