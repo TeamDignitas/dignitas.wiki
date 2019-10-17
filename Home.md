@@ -1,1 +1,1 @@
-Welcome to the tbd wiki!
+Welcome to the Dignitas wiki!
