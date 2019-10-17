@@ -1,9 +1,9 @@
 ## Assumptions
 
 * You are running Arch Linux + MariaDB + Apache.
-* The source code will reside under `/srv/http/tbd`.
-* The development site will be available at http://localhost/tbd/www/.
-* MariaDB connects with `username=root`, `password=<none>`, `host=localhost`, `database=tbd`.
+* The source code will reside under `/srv/http/dignitas`.
+* The development site will be available at http://localhost/dignitas/www/.
+* MariaDB connects with `username=root`, `password=<none>`, `host=localhost`, `database=dignitas`.
 
 For different setups, please adapt the instructions below.
 
@@ -13,13 +13,13 @@ For different setups, please adapt the instructions below.
 sudo pacman -S apache mariadb php php-apache git gettext marked
 ```
 
-## Clone and set up the tbd repo
+## Clone and set up the dignitas repo
 
 ```bash
 cd /srv/http/
-sudo git clone https://github.com/CatalinFrancu/tbd
-sudo chown -R youruser.youruser tbd
-cd tbd
+sudo git clone https://github.com/CatalinFrancu/dignitas
+sudo chown -R youruser.youruser dignitas
+cd dignitas
 scripts/setup.sh
 ```
 
@@ -32,17 +32,17 @@ Most likely you will only need to change
 
 ## Set up the log file
 
-Replace `/var/log/tbd.log` with the value you chose for `LOG_FILE` in `Config.php`.
+Replace `/var/log/dignitas.log` with the value you chose for `LOG_FILE` in `Config.php`.
 
 ```bash
-sudo touch /var/log/tbd.log
-sudo chmod 666 /var/log/tbd.log
+sudo touch /var/log/dignitas.log
+sudo chmod 666 /var/log/dignitas.log
 ```
 
 ## Create an empty database
 
 ```bash
-mysql -u root -e 'create database tbd charset utf8mb4'
+mysql -u root -e 'create database dignitas charset utf8mb4'
 php scripts/migration.php 
 ```
 
@@ -75,7 +75,7 @@ sudo apachectl restart
 
 ## Try it!
 
-Now http://localhost/tbd/www/ should work.
+Now http://localhost/dignitas/www/ should work.
 
 ## Keeping up to date
 
@@ -97,4 +97,4 @@ We follow the [Google Java style guide](https://google.github.io/styleguide/java
 
 ## Localization
 
-See [Localization](https://github.com/CatalinFrancu/tbd/wiki/Localization).
+See [Localization](https://github.com/CatalinFrancu/dignitas/wiki/Localization).
