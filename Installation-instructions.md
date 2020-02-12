@@ -10,7 +10,7 @@ For different setups, please adapt the instructions below.
 ## Install required packages
 
 ```bash
-sudo pacman -S apache mariadb php php-apache git gettext marked
+sudo pacman -S apache mariadb php php-apache git gettext
 ```
 
 ## Clone and set up the dignitas repo
