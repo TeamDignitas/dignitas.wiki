@@ -3,6 +3,7 @@
 * You are running Arch Linux + MariaDB + Apache.
 * The source code will reside under `/srv/http/dignitas`.
 * The development site will be available at http://localhost/dignitas/www/.
+* The shared drive is `/srv/http/dignitas-shared` and will be available at http://localhost/dignitas/www/static/.
 * MariaDB connects with `username=root`, `password=<none>`, `host=localhost`, `database=dignitas`.
 
 For different setups, please adapt the instructions below.
@@ -56,14 +57,16 @@ LoadModule rewrite_module modules/mod_rewrite.so
 
 Configure [php-apache](https://wiki.archlinux.org/index.php/Apache_HTTP_Server#Using_libphp) following the instructions.
 
-Allow `.htaccess` files:
+Allow `.htaccess` files and map the shared drive:
 
 ```
-<Directory "/srv/http">
+<Directory "/srv/http/dignitas/www">
     ...
     AllowOverride All
     ....
 </Directory>
+
+Alias "/static" "/srv/http/dignitas-shared"
 ```
 
 ## Restart the services
