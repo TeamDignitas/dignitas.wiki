@@ -60,13 +60,13 @@ Configure [php-apache](https://wiki.archlinux.org/index.php/Apache_HTTP_Server#U
 Allow `.htaccess` files and map the shared drive:
 
 ```
-<Directory "/srv/http/dignitas/www">
+<Directory "/srv/http">
     ...
     AllowOverride All
     ....
 </Directory>
 
-Alias "/static" "/srv/http/dignitas-shared"
+Alias "/dignitas/www/static" "/srv/http/dignitas-shared
 ```
 
 ## Restart the services
