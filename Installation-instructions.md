@@ -61,6 +61,8 @@ sudo php scripts/importSampleData.php
 
 Be sure you have read and understood the script's preamble. It deletes stuff!
 
+Note that this gives you a Romanian dataset. We are not currently aware of clones in other languages that can offer working datasets.
+
 ## Modify /etc/httpd/conf/httpd.conf (as root)
 
 Activate `mod_rewrite`: ensure the following line is not commented out:
