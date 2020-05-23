@@ -107,6 +107,8 @@ Git will let you know if any further action is needed:
 * config file changes: compare your `Config.php` file with `Config.php.sample`;
 * htaccess changes: compare your `www/.htaccess` file with `www/.htaccess.sample`.
 
+You can also rerun the import script whenever you wish. In the long run, this is easier than dealing with all the schema changes.
+
 ## Coding style
 
 We follow the [Google Java style guide](https://google.github.io/styleguide/javaguide.html). Most of the time you can just follow the style of existing code.
