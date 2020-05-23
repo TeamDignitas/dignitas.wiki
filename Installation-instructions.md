@@ -40,11 +40,16 @@ sudo touch /var/log/dignitas.log
 sudo chmod 666 /var/log/dignitas.log
 ```
 
+## Create the shared drive
+
+```bash
+sudo mkdir /srv/http/dignitas-shared
+```
+
 ## Create an empty database
 
 ```bash
 mysql -u root -e 'create database dignitas charset utf8mb4'
-php scripts/migration.php 
 ```
 
 ## Modify /etc/httpd/conf/httpd.conf (as root)
