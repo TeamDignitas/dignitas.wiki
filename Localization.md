@@ -1,18 +1,18 @@
 ## Basics
 
-The _dignitas_ database is in Romanian. The interface, however, has full localization support. To achieve this, strings in PHP and in Smarty templates are written in English and surrounded by calls to `gettext()`, such as
+The Dignitas database is in Romanian. The interface, however, has full localization support. To achieve this, strings in PHP and in Smarty templates are written as English keywords and surrounded by calls to `gettext()`, such as
 
 ```php
-{t}remember me for one year{/t}
+{t}label-remember-me{/t}
 ```
 
 or, with argument support,
 
 ```php
-{t 1=$upvotePriv|nf}You need at least %1 reputation to upvote.{/t}
+{t 1=$upvotePriv|nf}info-minimum-reputation-upvote-%1{/t}
 ```
 
-We use poedit to build the catalog of Romanian translations. So far these are the only languages we support.
+We use poedit to build the catalog of English and Romanian translations. So far these are the only languages we support.
 
 ## Installation
 
@@ -20,7 +20,7 @@ We use poedit to build the catalog of Romanian translations. So far these are th
 * Activate the `gettext` extension in PHP.
 * Choose the preferred locale in `Config.php`. Note that the names must match exactly. For instance, if your system has a `ro_RO` locale, but the `locale/` directory has a `ro_RO.utf8` subdirectory, localization won't work.
 
-## Usage
+## Developer notes
 
 We'd like to keep up with localization. You don't need to do the translation yourself, but we'd appreciate it if you tagged the strings that need be localized.
 
@@ -34,13 +34,13 @@ return 'autentificare eșuată';
 please say
 
 ```php
-return _('login failed');
+return _('info-login-failed');
 ```
 
 * In Smarty templates, use the `{t}` block around string literals. We recommend doing this at paragraph level:
 
 ```php
-{t}String to be localized{/t}
+{t}some-descriptive-string-keywords{/t}
 ```
 
 We use the [smarty-gettext](https://github.com/smarty-gettext/smarty-gettext) module. Please read its documentation, including the localization of plurals such as:
@@ -50,11 +50,11 @@ We use the [smarty-gettext](https://github.com/smarty-gettext/smarty-gettext) mo
   count=count($results)
   1=count($results)
   2=$query
-  plural="%1 results for %2"}
-One result for %2{/t}
+  plural="number-results-plural-%1-%2"}
+number-results-singular-%1-%2{/t}
 ```
 
-## Contributing translations
+## Translator notes
 
 This is optional, but we'll love you if you contribute your own translations! We use poedit for translating. It needs some light customization for the Smarty syntax (poedit doesn't know it by default).
 
@@ -79,4 +79,4 @@ To do the actual translation:
 
 Please note that Apache (and possibly other HTTP servers) tend to cache the translated catalog. If you notice your newly added translations aren't being picked up, please restart Apache.
 
-Before commiting your changes, please diff `messages.po` and ensure you haven't deleted any existing translations. If something goes wrong, for example if the path to the Smarty extractor is incorrect, then poedit simply comments out messages it can no longer find in the source code.
+Before committing your changes, please diff `messages.po` and ensure you haven't deleted any existing translations. If something goes wrong, for example if the path to the Smarty extractor is incorrect, then poedit simply comments out messages it can no longer find in the source code.
