@@ -52,6 +52,15 @@ sudo mkdir /srv/http/dignitas-shared
 mysql -u root -e 'create database dignitas charset utf8mb4'
 ```
 
+## Run the import script
+
+```bash
+tail -f /var/log/dignitas.log &   # to see what the script does
+sudo php scripts/importSampleData.php
+```
+
+Be sure you have read and understood the script's preamble. It deletes stuff!
+
 ## Modify /etc/httpd/conf/httpd.conf (as root)
 
 Activate `mod_rewrite`: ensure the following line is not commented out:
@@ -74,10 +83,9 @@ Allow `.htaccess` files and map the shared drive:
 Alias "/dignitas/www/static" "/srv/http/dignitas-shared
 ```
 
-## Restart the services
+Restart the Apache service
 
 ```bash
-sudo systemctl restart mariadb
 sudo apachectl restart
 ```
 
