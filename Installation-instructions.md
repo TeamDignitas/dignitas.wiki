@@ -18,7 +18,7 @@ sudo pacman -S apache mariadb php php-apache git gettext
 
 ```bash
 cd /srv/http/
-sudo git clone https://github.com/CatalinFrancu/dignitas
+sudo git clone https://github.com/TeamDignitas/dignitas
 sudo chown -R youruser.youruser dignitas
 cd dignitas
 scripts/setup.sh
@@ -117,4 +117,4 @@ We follow the [Google Java style guide](https://google.github.io/styleguide/java
 
 ## Localization
 
-See [Localization](https://github.com/CatalinFrancu/dignitas/wiki/Localization).
+See [Localization](https://github.com/TeamDignitas/dignitas/wiki/Localization).
