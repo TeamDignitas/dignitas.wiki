@@ -15,3 +15,7 @@ By default, Dignitas displays the domain part of these links, such as *en.wikipe
 Moderators can see a checkmark next to each answer. Click it to accept that answer as proof for the statement.
 
 To set a verdict for the statement, edit the statement. Only moderators can modify the verdict field.
+
+### Sending out invitations
+
+Moderators can send out email invitations, if these are enabled in the configuration file. Recipients can click the link in the email to join Dignitas. Currently, invitations cannot be revoked. The link to the invitation manager is on the moderator dashboard.
