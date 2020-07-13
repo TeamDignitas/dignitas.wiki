@@ -25,7 +25,7 @@ The link to the static resource manager is on the moderator dashboard. The defau
 Every resource specifies the locale it uses. When multiple resources exist with the same name, the system will load one in this order of preference:
 
 * the current user's locale;
-* the "any" locale (this can be useful for images, Javascript and/or CSS);
+* the "any" locale (this can be useful for language-independent resources such as images, Javascript and/or CSS);
 * the lexicographically smallest locale.
 
 ### Sending out invitations
