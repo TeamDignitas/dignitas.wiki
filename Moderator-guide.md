@@ -16,6 +16,18 @@ Moderators can see a checkmark next to each answer. Click it to accept that answ
 
 To set a verdict for the statement, edit the statement. Only moderators can modify the verdict field.
 
+### Managing static resources
+
+You can configure static resources (images, HTML, Javascript, CSS) to customize certain pages. These are currently limited to the home page for anonymous users and for logged in users.
+
+The link to the static resource manager is on the moderator dashboard. The default configuration looks for `homepage-top.html`, `homepage-bottom.html`, `homepage.js` and `homepage.css` for anonymous users, and does nothing for logged in users. Feel free to create additional resources (such as images) if your HTML requires them. Each of these resources has a *URL* link so you know how to include it in your HTML.
+
+Every resource specifies the locale it uses. When multiple resources exist with the same name, the system will load one in this order of preference:
+
+* the current user's locale;
+* the "any" locale (this can be useful for images, Javascript and/or CSS);
+* the lexicographically smallest locale.
+
 ### Sending out invitations
 
 Moderators can send out email invitations, if these are enabled in the configuration file. Recipients can click the link in the email to join Dignitas. Currently, invitations cannot be revoked. The link to the invitation manager is on the moderator dashboard.
