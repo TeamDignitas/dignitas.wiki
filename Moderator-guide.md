@@ -21,6 +21,16 @@ Every author must have a type (person, party, government body, company, church e
 
 The link to the author type manager is on the moderator dashboard.
 
+### Managing relationship types
+
+Every relationship must have a type. A person can be the mayor in a City Hall, the deputy mayor or a spokesperson. Similarly, a person can be a prime minister in a government, a justice minister or an education minister. These relationship types must be defined explicitly, including:
+
+* The name (for example *prime minister*).
+* The "from" and "to" author types (for example from "person" to "government").
+* The weight, which is a fractional number between 0.0 and 1.0 and is only relevant when the "from" author type has loyalty.
+* The "symmetric" checkbox. For example, kinship is symmetric. If A is related to B, but B is not related to A in a symmetric relationship, the system will complain during its nightly integrity check.
+* The "membership" checkbox. If checked, relationships of this type will be listed on the target author's page. For example, the person-to-party relationship should be checked as a membership, so that users visiting the party page can see a list of its members.
+
 ### Managing link domains
 
 Some items have external URL links:
