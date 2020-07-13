@@ -31,6 +31,8 @@ Every relationship must have a type. A person can be the mayor in a City Hall, t
 * The "symmetric" checkbox. For example, kinship is symmetric. If A is related to B, but B is not related to A in a symmetric relationship, the system will complain during its nightly integrity check.
 * The "membership" checkbox. If checked, relationships of this type will be listed on the target author's page. For example, the person-to-party relationship should be checked as a membership, so that users visiting the party page can see a list of its members.
 
+The link to the relationship type manager is on the moderator dashboard.
+
 ### Managing link domains
 
 Some items have external URL links:
@@ -52,6 +54,12 @@ Every resource specifies the locale it uses. When multiple resources exist with 
 * the current user's locale;
 * the "any" locale (this can be useful for language-independent resources such as images, Javascript and/or CSS);
 * the lexicographically smallest locale.
+
+### Managing help pages and categories
+
+Moderators can decide the layout and contents of the help section.
+
+The link to the help page and category manager is on the moderator dashboard.
 
 ### Sending out invitations
 
