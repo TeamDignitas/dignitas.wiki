@@ -1,5 +1,11 @@
 This guide aims to document actions that can be performed from the Dignitas web interface my moderators. There will be a separate guide for actions that require sysadmin skills.
 
+### Accepting answers and setting statement verdicts
+
+Moderators can see a checkmark next to each answer. Click it to accept that answer as proof for the statement.
+
+To set a verdict for the statement, edit the statement. Only moderators can modify the verdict field.
+
 ### Managing link domains
 
 Some items have external URL links:
@@ -9,12 +15,6 @@ Some items have external URL links:
 * author relations should state their source.
 
 By default, Dignitas displays the domain part of these links, such as *en.wikipedia.org*. A moderator can map these domain names to more user-friendly values such as *Wikipedia*. The link to the domain manager is on the moderator dashboard.
-
-### Accepting answers and setting statement verdicts
-
-Moderators can see a checkmark next to each answer. Click it to accept that answer as proof for the statement.
-
-To set a verdict for the statement, edit the statement. Only moderators can modify the verdict field.
 
 ### Managing static resources
 
