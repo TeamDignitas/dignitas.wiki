@@ -6,6 +6,12 @@ Moderators can see a checkmark next to each answer. Click it to accept that answ
 
 To set a verdict for the statement, edit the statement. Only moderators can modify the verdict field.
 
+### Managing canned responses
+
+You can define canned responses that address common problems concerning the style, format or contents of statements and answers. Users who comment on those items can pick a canned response (and possibly change it before posting it). For example, if a lot of new users post off-topic statements, you can have a canned response explaining why that is not acceptable.
+
+The link to the canned response manager is on the moderator dashboard.
+
 ### Managing link domains
 
 Some items have external URL links:
