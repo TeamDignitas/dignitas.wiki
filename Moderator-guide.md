@@ -61,6 +61,23 @@ Moderators can decide the layout and contents of the help section.
 
 The link to the help page and category manager is on the moderator dashboard.
 
+### Managing human-friendly possessive forms
+
+We would like to display an author's relationships in human-friendly fashion. Sometimes this is easy: Jane Smith is a *member of the Green Party*. But what about being the mayor of Paris? Defining an author called *Paris* is not useful. Paris is a city administered by many governing bodies which should not be lumped together. A much cleaner approach is to define the author type *city hall* and an author of that type, the City Hall of Paris. We can then define relations like *mayor* and *deputy mayor* between persons and city halls.
+
+But now another problem arises. If we simply display relationships as *«author name» is «relationship name» of «author name» since «date»*, then the mayor relationship would be displayed as "Anne Hidalgo is mayor of The City Hall of Paris since 2014". We would really like to display this as "Anne Hidalgo is mayor of Paris since 2014". This is where possessive forms come in. Possessive forms are especially useful in languages with inflected case systems.
+
+Whenever you add a relationship type, you can choose a **phrase type** to indicate how relations of that type are to be displayed.
+
+* normal: simply print the relation type name and the target author name, e.g. *«close relative of» «John Smith»*;
+* long possessive form: *«member» «of the Green Party»*;
+* short possessive form: *«mayor» «of Paris»* (when the target author would actually be *The City Hall of Paris*);
+* none: hide the target author entirely: *«prime minister»* (when the target author would be The Government of France).
+
+This works in conjunction with long and short possessive forms defined for authors that may need them. Only moderators can see and edit these values. For example, if a user adds The City Hall of Lyon, the system will note that city halls require short possessive forms (for the *mayor* relationship type) and nag moderators to add one for The City Hall of Lyon.
+
+When specifying possessive forms, moderators can use [square brackets] to indicate which portion of the target author name should be hyperlinked, if any. For example, if John Smith is a member **of the Green Party**, we don't want the entire possessive form to be hyperlinked, only the actual party name. This can be spelled as **of the [Green Party]**. This will produce a hyperlink like "member of the [Green Party](#)".
+
 ### Sending out invitations
 
 Moderators can send out email invitations, if these are enabled in the configuration file. Recipients can click the link in the email to join Dignitas. Currently, invitations cannot be revoked. The link to the invitation manager is on the moderator dashboard.
