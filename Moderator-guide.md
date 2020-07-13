@@ -17,7 +17,7 @@ The link to the canned response manager is on the moderator dashboard.
 Every author must have a type (person, party, government body, company, church etc.). Fresh Dignitas installations begin without any author types defined; therefore **you must define at least one type** before users are able to add new authors. Each author type has a name like "person" or "party" and several checkboxes:
 
 * Whether authors of this type may have loyalty or be the object of loyalty. For example, we are generally interested in people's loyalty to political parties, so you may wish to check the "has loyalty" box for the "person" author type as well as the "object of loyalty" box for the "party" author type.
-* Whether or not authors of this type may have colors. In particular, parties and alliances generally have a color.
+* Whether or not authors of this type may have colors. Parties and alliances traditionally have colors.
 
 The link to the author type manager is on the moderator dashboard.
 
