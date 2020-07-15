@@ -2,9 +2,9 @@ This guide aims to document maintenance actions that require sysadmin skills. Pl
 
 ### Exporting sample data
 
-If you export a sample dataset, then your developers can import it and quickly start hacking away.
+If you export a sample dataset, then your developers can import it and quickly start hacking away. Otherwise, they start with an empty database and need to do a lot of bootstrapping work.
 
-Choose two publicly accesible URLs for the database schema and for the JSON data. Export the database schema and data with
+Choose two publicly accesible URLs for the database schema and for the JSON data, for example on the shared drive. Export the database schema and data with
 
 ```sh
 mysqldump --no-data dignitas > /path/to/database-schema.sql
@@ -19,14 +19,14 @@ To import the sample data, your developers will have to edit `Config.php` and po
 sudo php /path/to/scripts/importSampleData.php
 ```
 
-This will wipe any locally saved data. The script is fairly informative about what it does and its command-line options.
+This will wipe any locally saved data. The script is fairly informative about what it does and about its command-line options.
 
 ### Scripts to run periodically
 
 Here are brief description of scripts under the `scripts/` directory that should be run periodically (nightly is probably fine). Each script contains further comments.
 
 * `checkLinksDomains.php`: Connects or disconnects links like `https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Paris` from human-readable domain names like *Wikipedia*.
-* `checkPossessive.php`: Checks that possessive forms are defined for authors who need them. For example, if The Paris City Hall is defined and it has a mayor, than it should also have a short possessive form such as *of [Paris]*.
+* `checkPossessive.php`: Checks that possessive forms are defined for authors who need them. For example, if The Paris City Hall is defined and it has a mayor, then it should also have a short possessive form such as *of [Paris]*.
 * `checkRelations.php`: Checks that kinship relations are specified both ways, among other things.
 * `checkStaticResources.php`: Reports orphan files that used to belong to static resources and, conversely, static resources that have no underlying file.
 * `cleanupOldReviews.php`: Discards reviews that nobody addressed for a while.
