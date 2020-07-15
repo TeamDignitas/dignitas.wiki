@@ -41,7 +41,7 @@ The cronjob for the Romanian site currently contains:
 
 ```sh
 0 5 * * * cd /srv/http/dignitas-shared/ && mysqldump --no-data dignitas > database-schema.sql && php /srv/http/dignitas.ro/scripts/exportSampleData.php > sample-data.json
-5 5 * * * php /srv/http/dignitas.ro/scripts/checkLinksDomains.php
+5 5 * * * php /srv/http/dignitas.ro/scripts/checkLinksDomains.php --fix
 6 5 * * * php /srv/http/dignitas.ro/scripts/checkPossessive.php
 7 5 * * * php /srv/http/dignitas.ro/scripts/checkRelations.php
 8 5 * * * php /srv/http/dignitas.ro/scripts/checkStaticResources.php
