@@ -6,7 +6,7 @@ If you export a sample dataset, then your developers can import it and quickly s
 
 Choose two publicly accesible URLs for the database schema and for the JSON data, for example on the shared drive. Export the database schema and data with
 
-```sh
+```bash
 mysqldump --no-data dignitas > /path/to/database-schema.sql
 php /path/to/scripts/exportSampleData.php > /path/to/sample-data.json
 ```
@@ -15,7 +15,8 @@ Currently you don't have too much control over what is being exported. The syste
 
 To import the sample data, your developers will have to edit `Config.php` and point `DATABASE_SCHEMA_URL` and `SAMPLE_DATA_URL` to the above URLs. Then they can run
 
-```sh
+```bash
+tail -f /var/log/dignitas.log &   # to see what the script does
 sudo php /path/to/scripts/importSampleData.php
 ```
 
@@ -39,7 +40,7 @@ It is a good idea to have cron jobs for the scripts above. The scripts output re
 
 The cronjob for the Romanian site currently contains:
 
-```sh
+```bash
 0 5 * * * cd /srv/http/dignitas-shared/ && mysqldump --no-data dignitas > database-schema.sql && php /srv/http/dignitas.ro/scripts/exportSampleData.php > sample-data.json
 5 5 * * * php /srv/http/dignitas.ro/scripts/checkLinksDomains.php --fix
 6 5 * * * php /srv/http/dignitas.ro/scripts/checkPossessive.php
