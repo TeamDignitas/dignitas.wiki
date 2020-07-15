@@ -37,8 +37,7 @@ Here are brief description of scripts under the `scripts/` directory that should
 
 It is a good idea to have cron jobs for the scripts above. The scripts output relevant information to the standard output. Therefore, if you specify a moderator's email address in the cron file (`MAILTO=abc@def.com`), the moderator will receive emails when something needs attention.
 
-The cronjob for the Romanian site currently contains:7 5 * * * php /srv/http/dignitas.ro/scripts/checkRelations.php
-
+The cronjob for the Romanian site currently contains:
 
 ```sh
 0 5 * * * cd /srv/http/dignitas-shared/ && mysqldump --no-data dignitas > database-schema.sql && php /srv/http/dignitas.ro/scripts/exportSampleData.php > sample-data.json
