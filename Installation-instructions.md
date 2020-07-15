@@ -42,6 +42,8 @@ sudo chmod 666 /var/log/dignitas.log
 
 ## Create the shared drive
 
+This is where uploads files will be stored (author images and others).
+
 ```bash
 sudo mkdir /srv/http/dignitas-shared
 ```
@@ -115,6 +117,8 @@ You can also rerun the import script whenever you wish. In the long run, this is
 
 We follow the [Google Java style guide](https://google.github.io/styleguide/javaguide.html). Most of the time you can just follow the style of existing code.
 
-## Localization
+## Further reading
 
-See [Localization](https://github.com/TeamDignitas/dignitas/wiki/Localization).
+* [[Moderator guide]]
+* [[Sysadmin guide]]
+* [[Localization]]
