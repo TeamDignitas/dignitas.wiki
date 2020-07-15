@@ -42,7 +42,7 @@ sudo chmod 666 /var/log/dignitas.log
 
 ## Create the shared drive
 
-This is where uploads files will be stored (author images and others).
+This is where uploaded files will be stored (author images and others).
 
 ```bash
 sudo mkdir /srv/http/dignitas-shared
