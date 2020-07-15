@@ -1,4 +1,4 @@
-This guide aims to document actions that can be performed from the Dignitas web interface my moderators. There will be a separate guide for actions that require sysadmin skills.
+This guide aims to document actions that can be performed from the Dignitas web interface by moderators. Refer to [[Sysadmin guide]] for actions that require sysadmin skills.
 
 ### Accepting answers and setting statement verdicts
 
