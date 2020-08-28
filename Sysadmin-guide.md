@@ -46,7 +46,8 @@ The cronjob for the Romanian site currently contains:
 6 5 * * * php /srv/http/dignitas.ro/scripts/checkPossessive.php
 7 5 * * * php /srv/http/dignitas.ro/scripts/checkRelations.php
 8 5 * * * php /srv/http/dignitas.ro/scripts/checkStaticResources.php --fix
-9 5 * * * php /srv/http/dignitas.ro/scripts/cleanupOldReviews.php
-10 5 * * * php /srv/http/dignitas.ro/scripts/computeLoyalties.php
-11 5 * * * php /srv/http/dignitas.ro/scripts/uploadCleanup.php
+9 5 * * * php /srv/http/dignitas.ro/scripts/cleanupBans.php
+10 5 * * * php /srv/http/dignitas.ro/scripts/cleanupOldReviews.php
+11 5 * * * php /srv/http/dignitas.ro/scripts/computeLoyalties.php
+12 5 * * * php /srv/http/dignitas.ro/scripts/uploadCleanup.php
 ```
