@@ -22,6 +22,12 @@ sudo php /path/to/scripts/importSampleData.php
 
 This will wipe any locally saved data. The script is fairly informative about what it does and about its command-line options.
 
+### Choosing your collation
+
+Your site might use a language with a collation different from English. For example, in Romanian _a < ă < â_, so _xyzam_ should come before _xyzăl_ in search results. `utf8mb4_romanian_ci` accomplishes this, while `utf8mb4_general_ci` does not.
+
+To specify your collation, please run `scripts/changeCollation.php <your_collation>`. You may need to rerun this as we add more fields that rely on alphabetical sorting. Just run it whenever you notice unordered results due to a bad collation.
+
 ### Scripts to run periodically
 
 Here are brief description of scripts under the `scripts/` directory that should be run periodically (nightly is probably fine). Each script contains further comments.
