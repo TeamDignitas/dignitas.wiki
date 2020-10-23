@@ -54,6 +54,21 @@ sudo mkdir /srv/http/dignitas-shared
 mysql -u root -e 'create database dignitas charset utf8mb4'
 ```
 
+## Enable some required PHP modules
+
+In `/etc/php/php.ini` uncomment the lines
+
+```
+extension=gettext
+extension=pdo_mysql
+```
+
+Then restart Apache.
+
+```bash
+sudo apachectl restart
+```
+
 ## Run the import script
 
 ```bash
