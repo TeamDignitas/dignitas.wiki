@@ -88,7 +88,7 @@ Activate `mod_rewrite`: ensure the following line is not commented out:
 LoadModule rewrite_module modules/mod_rewrite.so
 ```
 
-Configure [php-apache](https://wiki.archlinux.org/index.php/Apache_HTTP_Server#Using_libphp) following the instructions.
+Configure [php-apache](https://wiki.archlinux.org/index.php/Apache_HTTP_Server#Using_libphp) following the instructions. Currently, this requires you to load `php7_module` and `php7_module.conf` as well as switch to using `mpm_prefork_module`.
 
 Allow `.htaccess` files and map the shared drive:
 
@@ -99,7 +99,6 @@ Allow `.htaccess` files and map the shared drive:
     ....
 </Directory>
 
-Alias "/dignitas/www/static" "/srv/http/dignitas-shared
 ```
 
 Restart the Apache service
