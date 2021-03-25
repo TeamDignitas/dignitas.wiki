@@ -80,3 +80,9 @@ To do the actual translation:
 Please note that Apache (and possibly other HTTP servers) tend to cache the translated catalog. If you notice your newly added translations aren't being picked up, please restart Apache.
 
 Before committing your changes, please diff `messages.po` and ensure you haven't deleted any existing translations. If something goes wrong, for example if the path to the Smarty extractor is incorrect, then poedit simply comments out messages it can no longer find in the source code.
+
+## Javascript localisation
+
+In time, we collected enough Javascript strings that it was no longer scalable to translate them in the backend. We rolled our own rudimentary translation system for Javascript.
+
+To use it, please copy [en_US.js](https://github.com/TeamDignitas/dignitas/blob/master/www/js/locale/en_US.js) to your desired name and translate it. Please be sure to adapt the `_plural()` function to your language's needs. We can help with that part if you need us to.
