@@ -11,7 +11,7 @@ Please be aware that `prefers-color-scheme` is somewhat [ambiguous](https://deve
 You can set `COLOR_SCHEMES` to one of these values:
 
 1. `[ 'light' ]`: Support light mode only, regardless of the user preference. Hide the dark mode toggle.
-2. `[ 'light' ]`: Same, but for dark mode.
+2. `[ 'dark' ]`: Same, but for dark mode.
 3. `[ 'dark', 'light']`: Support both modes, use dark mode unless the user overrides it.
 4. `[ 'light', 'dark']`: Support both modes, use light mode unless the user overrides it.
 
