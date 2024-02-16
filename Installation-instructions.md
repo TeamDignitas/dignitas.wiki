@@ -88,7 +88,7 @@ Activate `mod_rewrite`: ensure the following line is not commented out:
 LoadModule rewrite_module modules/mod_rewrite.so
 ```
 
-Configure [php-apache](https://wiki.archlinux.org/index.php/Apache_HTTP_Server#Using_libphp) following the instructions. Currently, this requires you to load `php7_module` and `php7_module.conf` as well as switch to using `mpm_prefork_module`.
+Configure [php-apache](https://wiki.archlinux.org/index.php/Apache_HTTP_Server#Using_libphp) following the instructions. Currently, this requires you to load `php_module` and `php_module.conf` as well as switch to using `mpm_prefork_module`.
 
 Allow `.htaccess` files and map the shared drive:
 
@@ -121,7 +121,7 @@ git pull
 
 Git will let you know if any further action is needed:
 
-* database schema changes: run `php tools/migration.php`;
+* database schema changes: run `php scripts/migration.php`;
 * config file changes: compare your `Config.php` file with `Config.php.sample`;
 * htaccess changes: compare your `www/.htaccess` file with `www/.htaccess.sample`.
 
