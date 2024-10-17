@@ -19,7 +19,7 @@ sudo pacman -S apache mariadb php php-apache git gettext
 ```bash
 cd /srv/http/
 sudo git clone https://github.com/TeamDignitas/dignitas
-sudo chown -R youruser.youruser dignitas
+sudo chown -R youruser:youruser dignitas
 cd dignitas
 scripts/setup.sh
 ```
@@ -51,7 +51,7 @@ sudo mkdir /srv/http/dignitas-shared
 ## Create an empty database
 
 ```bash
-mysql -u root -e 'create database dignitas charset utf8mb4'
+mariadb -u root -e 'create database dignitas charset utf8mb4'
 ```
 
 ## Enable some required PHP modules
@@ -60,6 +60,7 @@ In `/etc/php/php.ini` uncomment the lines
 
 ```
 extension=gettext
+extension=intl
 extension=pdo_mysql
 ```
 
