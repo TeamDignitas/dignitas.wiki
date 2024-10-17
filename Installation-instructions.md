@@ -11,7 +11,7 @@ For different setups, please adapt the instructions below.
 ## Install required packages
 
 ```bash
-sudo pacman -S apache mariadb php php-apache git gettext
+sudo pacman -S apache mariadb php php-apache git gettext imagemagick
 ```
 
 ## Clone and set up the dignitas repo
@@ -61,6 +61,7 @@ In `/etc/php/php.ini` uncomment the lines
 ```
 extension=gettext
 extension=intl
+extension=iconv
 extension=pdo_mysql
 ```
 
