@@ -81,9 +81,14 @@ You do not need to list party memberships if a person has none. Similarly, if th
 
 If you want to explicitly list a politician as independent and have an independent loyalty bar, here is how we accomplished it on dignitas.ro.
 
-1. Create a new author type. Call it "independent" if you will (the name will not be visible publicly). Check the "object of loyalty" and "has a color" checkboxes.
+1. Create a new author type. Call it "independent" if you will (the name will not be visible publicly). Check the "object of loyalty" and "has a color" boxes.
 2. Create a relationship type from "person" to the newly created "independent" author type. Call it "independent" or anything else. Give it the "none" phrase type so that it **won't** be listed as "John Smith, independent independent". Give it a weight of 1 so that loyalty flows along it.
-3. Create an author of type "independent" called "independent author". Give it a nice color (white sounds good for independents). No other data is necessary. There will be no public links to this page, although it will be searchable.
+3. Create an author of type "independent" called "independent". (This title will show up when you hover over the loyalty bar). Give it a nice color (white sounds good for independents). No other data is necessary.
+4. For every independent politician, edit their profile and add a relationship of type "independent" and target "independent author". Set the start and end dates as usual.
+
+Loyalty bars will update after you run `scripts/computeLoyalties.php`.
+
+Users can search for "independent" and land on the independent author page, which is perhaps not ideal, but nothing to worry about either. You can display a list of independent politicians on this page if you wish. To achieve this, check the "membership relationship" box at step (2) above.
 
 ### Sending out invitations
 
