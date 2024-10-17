@@ -72,6 +72,19 @@ This works in conjunction with long and short possessive forms defined for autho
 
 When specifying possessive forms, moderators can use [square brackets] to indicate which portion of the target author name should be hyperlinked, if any. For example, if John Smith is a member *of the Green Party*, we don't want the entire possessive form to be hyperlinked, only the actual party name. This can be spelled as *of the [Green Party]*. This will produce a hyperlink like "member of the [Green Party](#)".
 
+### Creating independent politicians
+
+You do not need to list party memberships if a person has none. Similarly, if they leave their last party, you can simply put an end date on that relationship. However, two things will happen which may be undesirable to you:
+
+1. You will not see the "indepenent" keyword anywhere on the person's page.
+2. The loyalty bar will not be visible (at least, not after enough time passes since the person left the party).
+
+If you want to explicitly list a politician as independent and have an independent loyalty bar, here is how we accomplished it on dignitas.ro.
+
+1. Create a new author type. Call it "independent" if you will (the name will not be visible publicly). Check the "object of loyalty" and "has a color" checkboxes.
+2. Create a relationship type from "person" to the newly created "independent" author type. Call it "independent" or anything else. Give it the "none" phrase type so that it **won't** be listed as "John Smith, independent independent". Give it a weight of 1 so that loyalty flows along it.
+3. Create an author of type "independent" called "independent author". Give it a nice color (white sounds good for independents). No other data is necessary. There will be no public links to this page, although it will be searchable.
+
 ### Sending out invitations
 
 Moderators can send out email invitations, if these are enabled in the configuration file. Recipients can click the link in the email to join Dignitas. Currently, invitations cannot be revoked.
